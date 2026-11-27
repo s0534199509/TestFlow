@@ -1,0 +1,194 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": ""
+  },
+  "analysisStartTime": "2026-11-19T21:18:03.9065038Z",
+  "analysisEndTime": "2026-11-19T21:18:07.9637195Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 1,
+      "incidents": 5,
+      "effort": 0
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 0,
+        "Optional": 0,
+        "Potential": 0,
+        "Information": 5
+      },
+      "category": {
+        "Pkg": 5
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "TestFlow.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 0,
+      "properties": {
+        "appName": "TestFlow",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net10.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 55,
+        "numberOfCodeFiles": 9,
+        "linesTotal": 111677,
+        "linesOfCode": 352,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "18ac0146-6563-46d0-90e0-98cd9bb47308",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027EFCore.NamingConventions\u0027 10.0.0-rc.1; proposed upgrade to 10.0.1.",
+          "projectPath": "TestFlow.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "EFCore.NamingConventions, 10.0.0-rc.1",
+              "protected": "EFCore.NamingConventions, 10.0.0-rc.1"
+            },
+            "kind": "File",
+            "path": "TestFlow.csproj",
+            "snippet": "EFCore.NamingConventions, 10.0.0-rc.1",
+            "protectedSnippet": "EFCore.NamingConventions, 10.0.0-rc.1",
+            "label": "EFCore.NamingConventions 10.0.0-rc.1",
+            "properties": {
+              "PackageId": "EFCore.NamingConventions",
+              "PackageVersion": "10.0.0-rc.1",
+              "PackageNewVersion": "10.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "341995a3-3579-4639-b5c5-4c003cea1533",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.EntityFrameworkCore\u0027 10.0.1; proposed upgrade to 10.0.15.",
+          "projectPath": "TestFlow.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore, 10.0.1",
+              "protected": "Microsoft.EntityFrameworkCore, 10.0.1"
+            },
+            "kind": "File",
+            "path": "TestFlow.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore, 10.0.1",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore, 10.0.1",
+            "label": "Microsoft.EntityFrameworkCore 10.0.1",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore",
+              "PackageVersion": "10.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "6c2e708f-8e79-49b5-91fc-6019959edd37",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.EntityFrameworkCore.Design\u0027 10.0.1; proposed upgrade to 10.0.15.",
+          "projectPath": "TestFlow.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Design, 10.0.1",
+              "protected": "Microsoft.EntityFrameworkCore.Design, 10.0.1"
+            },
+            "kind": "File",
+            "path": "TestFlow.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Design, 10.0.1",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Design, 10.0.1",
+            "label": "Microsoft.EntityFrameworkCore.Design 10.0.1",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Design",
+              "PackageVersion": "10.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "10b3672c-03b2-4f78-a2d6-2490895f8a23",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.EntityFrameworkCore.SqlServer\u0027 10.0.1; proposed upgrade to 10.0.15.",
+          "projectPath": "TestFlow.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.SqlServer, 10.0.1",
+              "protected": "Microsoft.EntityFrameworkCore.SqlServer, 10.0.1"
+            },
+            "kind": "File",
+            "path": "TestFlow.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.SqlServer, 10.0.1",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.SqlServer, 10.0.1",
+            "label": "Microsoft.EntityFrameworkCore.SqlServer 10.0.1",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.SqlServer",
+              "PackageVersion": "10.0.1",
+              "PackageNewVersion": "10.0.15",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "55c1d612-9dd1-4ebe-8d66-c758944d4b01",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.EntityFrameworkCore.Tools\u0027 10.0.1; proposed upgrade to 11.0.0.",
+          "projectPath": "TestFlow.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Tools, 10.0.1",
+              "protected": "Microsoft.EntityFrameworkCore.Tools, 10.0.1"
+            },
+            "kind": "File",
+            "path": "TestFlow.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Tools, 10.0.1",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Tools, 10.0.1",
+            "label": "Microsoft.EntityFrameworkCore.Tools 10.0.1",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Tools",
+              "PackageVersion": "10.0.1",
+              "PackageNewVersion": "11.0.0",
+              "PackageReplacements": null
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "Pkg.0001": {
+      "id": "Pkg.0001",
+      "isFeature": false,
+      "description": "Project references a package included in this upgrade.\n\nThe project references one of the packages being upgraded. This finding records the reference (current and proposed version) so the assessment lists every affected project even when no breaking API changes were detected.",
+      "label": "Project references an upgraded package",
+      "severity": "Information",
+      "effort": 0
+    }
+  }
+}

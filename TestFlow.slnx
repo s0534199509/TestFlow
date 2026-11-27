@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BL/BL.csproj" Id="b5aee746-897c-494a-91fc-ea9af6ef7a85" />
+  <Project Path="DAL/DAL.csproj" Id="836645bb-8be0-4cd2-ad21-12943d03dbec" />
+  <Project Path="TestFlow/TestFlow.csproj" />
+  <Project Path="UI_WPF_TestFlow/UI_WPF_TestFlow.csproj" Id="69a6d049-bfec-427a-bff3-81b972446a09" />
+</Solution>
