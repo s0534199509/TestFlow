@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text;
 
-namespace DAL
+namespace Entities
 {
-    internal class TestCases
+    public class TestCases
     {
         public int Id { get; set; }
         public int TestSuiteId { get; set; }

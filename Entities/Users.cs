@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text;
 
-namespace DAL
+namespace Entities
 {
-    enum ERole { Tester,Developer}
-    internal class Users
+    public enum ERole { Tester,Developer}
+    public class Users
     {
         public int Id { get; set; }
         [Required]

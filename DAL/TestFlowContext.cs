@@ -26,12 +26,12 @@ namespace DAL
         {
             base.OnModelCreating(modelBuilder);
 
-            modelBuilder.Entity<Users>()
+            modelBuilder.Entity<Entities.Users>()
                 .HasIndex(u => u.NationalId)
                 .IsUnique();
 
-            modelBuilder.Entity<Projects>().HasData(
-                new Projects
+            modelBuilder.Entity<Entities.Projects>().HasData(
+                new Entities.Projects
                 {
                     Id = 10,
                     Name = "Smoke Test Project",

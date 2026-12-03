@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text;
 
-namespace DAL
+namespace Entities
 {
-    enum EStatusBug { Open,InProgress,Fixed,Closed,ReOpened}
-    enum ESeverity { Minor,Major,Critical,Blocker}
-    internal class Bugs
+    public enum EStatusBug { Open,InProgress,Fixed,Closed,ReOpened}
+    public enum ESeverity { Minor,Major,Critical,Blocker}
+    public class Bugs
     {
         public int Id { get; set; }
         public int TestCaseResultId { get; set; }

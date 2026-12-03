@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text;
 
-namespace DAL
+namespace Entities
 {
-    enum EStatusRun { Planned,InProgress,Completed}
-    internal class TestRun
+    public enum EStatusRun { Planned,InProgress,Completed}
+    public class TestRun
     {
         public int Id { get; set; }
         public int ProjectId { get; set; }

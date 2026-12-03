@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text;
 
-namespace DAL
+namespace Entities
 {
-    enum EStatus {Passed,Failed,Blocked,Untested }
-    internal class TestCaseResults
+    public enum EStatus {Passed,Failed,Blocked,Untested }
+    public class TestCaseResults
     {
         public int Id { get; set; }
         public int TestRunId { get; set; }
